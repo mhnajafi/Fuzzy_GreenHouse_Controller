@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"fuzzy_controller\startup_stm32f105xc.o"
+"fuzzy_controller\main.o"
+"fuzzy_controller\stm32f1xx_it.o"
+"fuzzy_controller\stm32f1xx_hal_msp.o"
+"fuzzy_controller\sht85.o"
+"fuzzy_controller\fuzzy.o"
+"fuzzy_controller\stm32f1xx_hal_gpio_ex.o"
+"fuzzy_controller\stm32f1xx_hal_i2c.o"
+"fuzzy_controller\stm32f1xx_hal.o"
+"fuzzy_controller\stm32f1xx_hal_rcc.o"
+"fuzzy_controller\stm32f1xx_hal_rcc_ex.o"
+"fuzzy_controller\stm32f1xx_hal_gpio.o"
+"fuzzy_controller\stm32f1xx_hal_dma.o"
+"fuzzy_controller\stm32f1xx_hal_cortex.o"
+"fuzzy_controller\stm32f1xx_hal_pwr.o"
+"fuzzy_controller\stm32f1xx_hal_flash.o"
+"fuzzy_controller\stm32f1xx_hal_flash_ex.o"
+"fuzzy_controller\stm32f1xx_hal_exti.o"
+"fuzzy_controller\stm32f1xx_hal_tim.o"
+"fuzzy_controller\stm32f1xx_hal_tim_ex.o"
+"fuzzy_controller\stm32f1xx_hal_uart.o"
+"fuzzy_controller\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "Fuzzy_Controller\Fuzzy_Controller.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Fuzzy_Controller.map" -o Fuzzy_Controller\Fuzzy_Controller.axf
